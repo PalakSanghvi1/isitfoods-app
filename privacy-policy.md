@@ -14,7 +14,7 @@ Is It? Foods is an iPhone app that checks packaged foods against vegetarian, veg
 ## What stays on your phone
 
 - The diets you check for, your settings and your own overrides. The app never sends them to us. If you use "Draft an email" to ask a brand about a product, the draft names your diet, and it's yours to change, send or not.
-- The last 20 products you looked at.
+- The last 100 products you scanned or opened.
 - The ingredient lists from your own label photos, by barcode. The one you've said matches the package keeps deciding what the app tells you about that product. If you haven't said so about a photo, or a later one reads differently, that list stays too, until you say which one is right. The app also keeps the last list we had for that product, even after yours is gone. For older products, it keeps only the barcode and a note that there was a list.
 - Any ingredient list you type or paste without a photo stays on the phone, and the app doesn't save it. If you typed it for a product, the app only notes what it made of the list for each diet, and whether it said the same as the list we have or the one from your photo, so it can ask you which list is right.
 - Your answer about Claude reading what you send.
