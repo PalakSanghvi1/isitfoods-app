@@ -36,7 +36,7 @@ Each time it opens, the app also asks Expo, the service that delivers fixes to i
 **When you photograph an ingredient list.** If you've said yes to Claude reading it, the photo goes to our server and on to Claude, which reads the list. The app sends a smaller copy, without the place it was taken. We keep:
 
 - a record of each photo we read: your ID, the product's barcode, when it was, whether the list could be read, and what it cost us
-- for a product's label, the list Claude read and which parts it couldn't, privately. We keep the list even if you don't confirm it
+- for a product's label, the list Claude read, which parts it couldn't, and any certification marks it saw, privately. We keep the list even if you don't confirm it
 - for one that could be read clearly, the photo too, privately, for the times below
 
 If you fix the list and send it, the photo goes to our server again with it. We keep your version of the list and the photo privately, with your ID, and check one against the other. Claude doesn't get what you typed, unless you suggest a correction about that list and send evidence with it: then it gets the list too.
@@ -47,11 +47,11 @@ If you then say the list matches the package, we may publish the list, so the ne
 
 **When you suggest a correction.** We keep what you tell us, with your ID: the product, the ingredient, where you say it comes from, which products you say that's true for, your note, your link and your photo. We read it ourselves to decide whether to change anything. If you send a note, a link or a photo, Claude reads those too, and opens the link, if you've said it may. We keep its summary and the words it quotes. Other shoppers never see them. They may see the fact we confirm from them, such as "a statement from the maker, Mar 2026".
 
-You can also send a photo of a package that says it's vegan. We keep it with your ID, as we keep a suggestion, and look at it ourselves. Claude doesn't get it.
+You can also send a photo of a package that says it's vegan. We keep it with your ID, as we keep a suggestion, and look at it ourselves. Claude doesn't get it. The same goes for one that says it's plant-based, or that has India's green dot.
 
 A screenshot of an email can show your name or address. Please crop or cover anything you don't want us to have.
 
-**When a package says it's vegan.** If a photo you sent of a product's package shows a vegan certifier's mark, such as Certified Vegan, or the maker's own words, such as "suitable for vegans", we may keep a copy of it as the evidence for the facts we confirm from it about that product. We look at it first, and keep it only if nothing personal is in it, such as a face, a hand or a room. The copy doesn't have your ID, and other shoppers never see it. It stays after your own photo is deleted, and after you delete your data, for as long as we use those facts, and we delete it within a day after we stop.
+**When a package says it's vegan or vegetarian.** If a photo you sent of a product's package shows a vegan certifier's mark, such as Certified Vegan, the maker's own words, such as "suitable for vegans" or "plant-based", or India's green dot for vegetarian food, we may keep a copy of it as the evidence for the facts we confirm from it about that product. We look at it first, and keep it only if nothing personal is in it, such as a face, a hand or a room. The copy doesn't have your ID, and other shoppers never see it. It stays after your own photo is deleted, and after you delete your data, for as long as we use those facts, and we delete it within a day after we stop.
 
 **When you send feedback or report a problem.** We keep what you type, with your ID, the version of your app, your iOS version, and the product's barcode if you opened the page from a product. You can add one screenshot from your photos. The app sees only the picture you pick, and sends a smaller copy, without the place or time it was taken. We keep it privately, and other shoppers never see it. The screen lists all of it before you send it. We read it ourselves, to fix and improve the app, and Claude doesn't get it. We can't write back, because the app doesn't know who you are, so please leave out your name and anything else private, and crop or cover it in the screenshot.
 
