@@ -1,8 +1,8 @@
 # Privacy policy for Is It? Foods
 
-**In effect from December 24, 2026**
+**In effect from December 25, 2026**
 
-Is It? Foods is an iPhone app that checks packaged foods against vegetarian, vegan and Jain diets. It's made and run by [name to be added] ("we" on this page), and it's for people in the United States.
+Is It? Foods is an iPhone app that checks packaged foods against vegetarian, vegan and Jain diets. It's made and run by Palak Sanghvi ("we" on this page), and it's for people in the United States.
 
 ## The short version
 
@@ -123,4 +123,4 @@ We'll change this page and the date at the top. If we want to send something new
 
 ## Contact
 
-[name to be added], [contact email to be added]
+Palak Sanghvi, [contact email to be added]
