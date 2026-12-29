@@ -1,7 +1,11 @@
-# Is It? Foods
+# Leelu
 
-An iPhone app that checks packaged foods against vegetarian, vegan and Jain diets. When it can't be sure about an ingredient, it says so instead of guessing.
+The website of Leelu, an iPhone app that checks packaged foods against vegetarian, vegan and Jain diets. When it can't be sure about an ingredient, it says so instead of guessing.
 
-It's still being tested and isn't in the App Store yet.
+It's still being tested, under the name "Is It? Foods", and isn't in the App Store yet.
 
-- [Privacy policy](privacy-policy.md)
+- [Website](https://palaksanghvi1.github.io/isitfoods-app/)
+- [Support](https://palaksanghvi1.github.io/isitfoods-app/support)
+- [Privacy policy](https://palaksanghvi1.github.io/isitfoods-app/privacy-policy)
+
+The font is Onest, under the [SIL Open Font License](assets/fonts/OFL.txt).
