@@ -125,11 +125,14 @@ footer ul{align-content:start}
 
 
 @media (max-width:58em){.hero .in.g{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:40em){.phones .back{display:none}.phones .phone{--z:.84}}
+/* On a phone, both screens stay, smaller and overlapping as they do on a computer. */
+@media (max-width:36em){.phones .phone{--z:.6}.phones .back{margin:3rem -4rem 0 0}}
+@media (max-width:27em){.phones .phone{--z:.53}}
+@media (max-width:24em){.phones .phone{--z:.5}}
 /* The other pages: the same sage top, and the app's rounded cards. */
 .bar-top{background:var(--bright);color:var(--onbright)}
 .bar-top .brand img{margin:0 -.375rem 0 -.4375rem}
 .mail,.warn{border-radius:22px}.mail{border:1px solid var(--strong)}
 .sec,.pol>h2{border-top-width:1px;border-top-color:var(--strong)}.toc ul{border-top-width:1px;border-top-color:var(--strong)}
 
-@media (max-width:23em){.phones .phone{--z:.76}}
+@media (max-width:22em){.phones .phone{--z:.42}.phones .back{margin-right:-3.25rem}}
