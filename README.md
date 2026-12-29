@@ -8,4 +8,6 @@ It's still being tested, under the name "Is It? Foods", and isn't in the App Sto
 - [Support](https://palaksanghvi1.github.io/isitfoods-app/support)
 - [Privacy policy](https://palaksanghvi1.github.io/isitfoods-app/privacy-policy)
 
+After changing `assets/site.css`, change the `?v=` after its name in all three pages. Browsers keep the old styles for a while otherwise, and show the new page with them.
+
 The font is Onest, under the [SIL Open Font License](assets/fonts/OFL.txt).
